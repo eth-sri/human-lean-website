@@ -42,6 +42,7 @@
     <a href="#faithfulness-audit" aria-current="location">Unfaithfulness in the wild</a>
     <a href="#good">Easing human review of formalizations</a>
     <a href="#unit-distance">Unit-distance proof</a>
+    <a href="#author-collaborations">Human proofs</a>
     <a href="#more-to-come">More to come</a>
   </nav>
   </div>
@@ -162,6 +163,22 @@
     </div></div>
   </div></details>
   <p><a href="data/unit-distance/unit-distance.zip" download>Download Lean project (.zip)</a></p>
+</section>
+
+<section class="section" id="author-collaborations" aria-labelledby="author-collaborations-h">
+  <h2 id="author-collaborations-h">Strengthening human proofs</h2>
+  <p>HumanLean can flag issues in the original mathematics, helping strengthen human proofs. We applied HumanLean to three ICLR papers and asked their authors to clarify the issues it identified. The authors refined assumptions, corrected results and fixed proofs. HumanLean then produced faithful Lean formalizations of <strong>all 33 evaluated results</strong>, as the authors confirmed. We hope HumanLean can help other authors improve their proofs.</p>
+  <div class="source-size-table" tabindex="0" role="region" aria-label="Author revisions and results formalized">
+    <table class="faithfulness-table audit-table" aria-label="Author revisions by paper">
+      <thead><tr><th scope="col">Paper</th><th scope="col">Results formalized</th><th scope="col">Assumptions refined</th><th scope="col">Results corrected</th><th scope="col">Proofs fixed</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><a href="https://arxiv.org/abs/2306.10426v4" target="_blank" rel="noopener">Interval Bound Propagation</a><span class="finding-context"><a href="https://github.com/AlgebraLoveme/ibp-theory-formalization" target="_blank" rel="noopener">Lean on GitHub</a></span></th><td>12</td><td>1</td><td>3</td><td>1</td></tr>
+        <tr><th scope="row"><a href="https://arxiv.org/abs/2512.01782v5" target="_blank" rel="noopener">Dual Randomized Smoothing</a><span class="finding-context"><a href="https://github.com/AlgebraLoveme/dual-rs-formalization" target="_blank" rel="noopener">Lean on GitHub</a></span></th><td>3</td><td>0</td><td>1</td><td>1</td></tr>
+        <tr><th scope="row"><a href="https://arxiv.org/abs/2410.06816v5" target="_blank" rel="noopener">Multi-Neuron Convex Relaxations</a><span class="finding-context"><a href="https://github.com/AlgebraLoveme/multineuron-formalization" target="_blank" rel="noopener">Lean on GitHub</a></span></th><td>18</td><td>4</td><td>4</td><td>2</td></tr>
+        <tr><th scope="row">Total</th><td><strong>33</strong></td><td><strong>5</strong></td><td><strong>8</strong></td><td><strong>4</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
 </section>
 
 <section class="section" id="more-to-come" aria-labelledby="more-h">
